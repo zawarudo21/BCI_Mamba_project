@@ -1,0 +1,29 @@
+# PyTorch with CUDA 12.1 (install separately if needed)
+# pip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu121
+
+# Mamba dependencies (require CUDA)
+mamba-ssm==2.2.4
+causal-conv1d==1.5.0.post8
+
+# Core dependencies
+omegaconf>=2.3.0
+h5py>=3.9.0
+scipy>=1.11.0
+numpy>=1.24.0
+einops>=0.7.0
+pyyaml>=6.0
+tqdm>=4.66.0
+
+# Training utilities
+editdistance>=0.6.2
+
+# Visualization (optional)
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# Hugging Face (for data download)
+huggingface-hub>=0.19.0
+
+# Build tools (for mamba-ssm compilation)
+packaging>=23.0
+ninja>=1.11.0
